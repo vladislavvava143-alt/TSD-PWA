@@ -1,4 +1,4 @@
-const CACHE_NAME = 'blum-warehouse-v2.9.0';
+const CACHE_NAME = 'blum-warehouse-v3.0.4';
 const ASSETS = [
   'index.html',
   'manifest.json',
