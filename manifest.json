@@ -4,8 +4,8 @@
   "description": "Приложение для инвентаризации склада",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#F4F4F4",
-  "theme_color": "#E25D1D",
+  "background_color": "#F4F3F1",
+  "theme_color": "#F4F3F1",
   "orientation": "portrait",
   "icons": [
     {
